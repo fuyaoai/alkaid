@@ -1,0 +1,398 @@
+{
+  "meta": {
+    "title": "Alkaid — Every answer links back to the exact line it came from",
+    "description": "Alkaid is an AI knowledge base that runs on your own computer. Drop in case files, contracts, policies and meeting notes; ask a question and every claim comes back with the file and line number it came from. Your library is a folder of Markdown files on your disk. No upload, no account, no sign-in."
+  },
+  "nav": {
+    "why": "Why it's different",
+    "how": "How it works",
+    "library": "Your library",
+    "formats": "Formats",
+    "download": "Download",
+    "faq": "FAQ",
+    "cta": "Download",
+    "langSwitch": "中文",
+    "langSwitchTitle": "切换到中文版"
+  },
+  "hero": {
+    "eyebrow": "A local AI knowledge base for legal work",
+    "h1": [
+      "Every answer links back",
+      "to the exact line it came from"
+    ],
+    "lead": "Drop in case files, contracts, policies and meeting notes. Ask a question in plain language — and every claim in the answer carries the file and line number behind it. Click once and you are reading that line. Your library is a folder of Markdown files on your own computer.",
+    "ctaPrimary": "Download the app",
+    "ctaSecondary": "See how it works",
+    "meta": [
+      "v1.0.0 preview",
+      "60 days, no key required",
+      "No activation code",
+      "No sign-up, no sign-in"
+    ],
+    "shotAlt": "The Alkaid answer view: asked why a Supreme People's Court judgment did not treat a share transfer as a guarantee, the answer gives three reasons, each cited to a section and line number in the judgment",
+    "shotCap": "Real interface. \"§3, point 1\" and \"lines 147–157\" in the answer point at real lines in your library — click one and you are there. Footnotes expand to show the quoted passage. The app interface is currently Chinese-only; this page is the English overview."
+  },
+  "trust": [
+    {
+      "k": "No account",
+      "v": "No sign-up, no sign-in — install and start"
+    },
+    {
+      "k": "No telemetry",
+      "v": "No analytics, no usage data collected"
+    },
+    {
+      "k": "Library on disk",
+      "v": "Plain Markdown in your own folder — uninstalling leaves it intact"
+    },
+    {
+      "k": "Readable offline",
+      "v": "Open, browse and search with the network off"
+    }
+  ],
+  "why": {
+    "kicker": "Why it's different",
+    "h2": [
+      "It isn't better at sounding confident.",
+      "It's better at being checked."
+    ],
+    "sub": "Every AI on the market will hand you a paragraph that reads well. What we add is the ability to verify that paragraph on the spot.",
+    "points": [
+      {
+        "idx": "01",
+        "h3": "Cited down to the line",
+        "p": "The answer says §3, point 1 — or lines 147–157. That means a specific file and a specific line in your library. Click it, read the passage yourself."
+      },
+      {
+        "idx": "02",
+        "h3": "If it isn't in the library, it says so",
+        "p": "It only answers from material you actually have. When it can't find something, it tells you the library has nothing on it and records the gap — instead of filling the hole with plausible prose."
+      },
+      {
+        "idx": "03",
+        "h3": "Your files stay on your computer",
+        "p": "No cloud account, no sync. The library is a folder of Markdown files — open it in Obsidian or any editor you like."
+      },
+      {
+        "idx": "04",
+        "h3": "Correct it once and it remembers",
+        "p": "\"No — here's how we actually do it.\" That sentence gets written into the library, and the next time the same question comes up, it answers your way. It grows into your practice."
+      }
+    ]
+  },
+  "proof": {
+    "title": "Three rules that don't rely on the model behaving",
+    "items": [
+      {
+        "k": "01 · Audit trail",
+        "h3": "Every question is written to disk",
+        "p": "The question, the answer and a snapshot of each citation land in logs/qa.jsonl. Who asked what, on which day, on the strength of which lines — you can go back and check."
+      },
+      {
+        "k": "02 · Verbatim check",
+        "h3": "Citations are verified by a script",
+        "p": "Each quote is compared word for word against the source. If it doesn't match, the citation isn't allowed into the answer. Verification is a script that runs before the answer leaves — not the model's good intentions."
+      },
+      {
+        "k": "03 · It declines",
+        "h3": "Gaps get recorded",
+        "p": "Ask about something the library doesn't cover and it won't invent. It tells you what's missing — and that gap can go straight onto a to-do list."
+      }
+    ],
+    "note": "The audit trail and the verbatim check are run by a script the assistant calls before answering. They are not enforced by the kernel, so they can be bypassed. If you are auditing, look at logs/qa.jsonl — a question with no record there is itself a problem."
+  },
+  "how": {
+    "kicker": "How it works",
+    "h2": "Three steps from a pile of files to a library you can question",
+    "sub": "No folders to create, no tags to write, no method to learn first. Drop the files in, let it sort them out, start asking.",
+    "steps": [
+      {
+        "n": "STEP 01",
+        "h4": "Drop your material in",
+        "p": "Case files, contracts, scans, recordings, spreadsheets — drag them into the window. Common formats are converted to readable text on the way in, so you don't have to tidy anything first."
+      },
+      {
+        "n": "STEP 02",
+        "h4": "It files everything itself",
+        "p": "Source documents, case cards, parties, timelines, element tables, statutes, topics — the structure grows layer by layer. When two places reference the same document, it links them."
+      },
+      {
+        "n": "STEP 03",
+        "h4": "Ask, and get the source",
+        "p": "Ask in your own words. Every sentence in the answer carries its source; one click takes you to the line. If it gets something wrong, correct it once and it remembers."
+      }
+    ],
+    "note": "Answering a question needs a model. Connect your own model API — or, if you want the model on your own machine too, we have a local AI hardware option."
+  },
+  "library": {
+    "kicker": "Your library",
+    "h2": "It files your case the way a case file should be",
+    "sub": "Four Supreme People's Court judgments went in; eight sections and 65 documents came out — source text, case cards, parties, timelines, element tables, statutes, topics. You didn't create a folder or write a tag.",
+    "shotAlt": "The Alkaid reading view: a judgment opened in its case-file structure, with case status and breadcrumbs at the top, body text readable and editable",
+    "cap": "Reading view: the judgment's text is unchanged and the line numbers line up. Case status sits at the top; breadcrumbs take you back up a level. 8 sections · 65 documents · all on this machine.",
+    "feats": [
+      {
+        "h4": "Common formats, as they are",
+        "p": "PDF, Word, Excel, PowerPoint, scans, recordings — they become readable text on the way in. For pages a phone camera or a stamp made hard to read, a local model takes a second pass — and the pre-correction text is kept so you can compare word for word."
+      },
+      {
+        "h4": "Links grow on their own",
+        "p": "When two places reference the same document, it connects them. Across 65 documents, 209 links grew — and you can see every one of them on the graph."
+      },
+      {
+        "h4": "The library is yours, not ours",
+        "p": "It is a folder of Markdown. Uninstall the app and the material is still there — open it in Obsidian or any editor you like."
+      }
+    ]
+  },
+  "graph": {
+    "kicker": "Graph",
+    "h2": [
+      "On one screen:",
+      "what connects to what"
+    ],
+    "sub": "Each dot is a document; each line is a reference. Colour marks the section — one case forms one cluster, the shared statute library forms another. The empty area is the part nobody has written yet.",
+    "shotAlt": "The Alkaid graph view: 68 nodes, 66 parent links and 209 cross-links, coloured by section",
+    "cap": "Real interface: 68 nodes · 66 parent links · 209 cross-links. Scroll to zoom, drag to pan, click a node and the file tree jumps to that document.",
+    "feats": [
+      {
+        "h4": "One click to the document",
+        "p": "Any node opens the document behind it — and every link inside a document jumps back the other way."
+      },
+      {
+        "h4": "Find the islands",
+        "p": "A cluster with few lines, a node hanging on its own — that is material nobody uses, or something that should have been written and wasn't."
+      },
+      {
+        "h4": "Not decoration",
+        "p": "The graph is computed from the real links in your library, not drawn to look impressive. Add a document and a line appears."
+      }
+    ]
+  },
+  "uses": {
+    "kicker": "Who uses it",
+    "h2": [
+      "Start with your problem.",
+      "Then what it does about it."
+    ],
+    "sub": "It is not an assistant that does everything. Three kinds of people, three specific headaches — see whether one of them is the thing sitting on your desk.",
+    "items": [
+      {
+        "h4": "Lawyers and legal professionals",
+        "painLabel": "Where it hurts",
+        "pain": "Too many cases, material everywhere, and the important part still has to be found by hand. A complex case costs days just to get the thread straight; a simple one is a grind of checking clauses, verifying wording and reformatting.",
+        "fixLabel": "What it does",
+        "fix": "The material gets filed first; timeline, parties, amounts and the points in dispute fit on one screen, with inconsistencies flagged. Whatever is missing becomes a list to chase. When you draft, it starts from the way your own library writes."
+      },
+      {
+        "h4": "Parties to a case",
+        "painLabel": "Where it hurts",
+        "pain": "You don't know the law, so half of it is panic. A stack of evidence and no idea which page matters; you can't explain who is who; searching online makes it worse; and asking a lawyer one question takes days.",
+        "fixLabel": "What it does",
+        "fix": "It lays the story out in order — people, dates, amounts, the legal relationship at each step. Which statute applies and what comes next, explained one point at a time. And the document you have to file, it helps you write."
+      },
+      {
+        "h4": "Companies, institutions, departments",
+        "painLabel": "Where it hurts",
+        "pain": "Contracts live on three different laptops and one contract has three versions. When a dispute starts, collecting the material takes a week of chasing people. When the person who handled it leaves, what was agreed and which clause was conceded has to be reconstructed from scratch.",
+        "fixLabel": "What it does",
+        "fix": "Contracts, disputes, complaints and penalties go into one library, filed by topic with older versions marked. Reviewing a contract means comparing it clause by clause against your own template and past terms — anything that moved stands out. Statements, defences and internal memos get drafted in the voice you already use."
+      }
+    ],
+    "note": "AI output cannot be guaranteed accurate. Anything you intend to rely on must be checked by a person."
+  },
+  "formats": {
+    "kicker": "Formats",
+    "h2": "Whatever the format, drop it in",
+    "sub": "No converting first. No Python, no Xcode. Install the app and drag the file in.",
+    "groups": [
+      {
+        "h4": "Documents",
+        "p": "PDF · Word (doc / docx) · Excel (xlsx / xlsm) · PowerPoint (pptx / pptm) · RTF · ODT · HTML · Markdown · txt · csv · JSON · YAML · log"
+      },
+      {
+        "h4": "Images and scans",
+        "p": "png · jpg · jpeg · webp · bmp · gif · tif · tiff · heic · heif. The system recogniser runs first; pages it isn't sure about go to local OCR."
+      },
+      {
+        "h4": "Audio and video",
+        "p": "mp3 · wav · m4a · aac · flac · aiff · ogg · opus · wma · mp4 · mov · m4v. The recording of a meeting becomes searchable minutes."
+      },
+      {
+        "h4": "Recognition boost (macOS)",
+        "p": "For scans shot on a phone, stamped, or skewed: pages the system isn't confident about are re-read by a local open-source model, and the earlier text is kept so you can compare word for word. It only picks the doubtful pages, three at most per run, roughly 40–70 seconds per page."
+      }
+    ],
+    "note": "On Windows, audio transcription needs you to download the speech model once inside the app (the engine ships with the installer). The recognition boost is macOS-only for now. Text recognition for images and scans works on both platforms."
+  },
+  "download": {
+    "kicker": "Download",
+    "h2": "Install it. Drop your files in.",
+    "sub": "Double-click to install and it opens ready to use. This build carries a 60-day licence — no code to ask me for, no sign-up, no sign-in.",
+    "cards": [
+      {
+        "os": "macOS",
+        "tag": "Recommended",
+        "meta": "Apple silicon (M1 / M2 / M3 / M4)<br>v1.0.0 · 147 MB download · .dmg<br>About 341 MB once installed",
+        "btn": "Download for macOS",
+        "alt": "Intel Macs: not built yet"
+      },
+      {
+        "os": "Windows",
+        "tag": "No install",
+        "meta": "64-bit (Windows 10 / 11)<br>v0.20.31 · 156 MB download · .zip<br>Unzip and run Alkaid.exe, about 414 MB",
+        "btn": "Download for Windows",
+        "alt": "Unzip the archive and run Alkaid.exe inside — nothing to install. The 1.0.0 build for Windows is being verified on real hardware and will replace this one."
+      },
+      {
+        "os": "Mirror for China",
+        "tag": "Backup",
+        "meta": "Direct link via Lark · Mac and Windows installers<br>Use this if GitHub won't download",
+        "btn": "Mirror download",
+        "alt": "Still stuck? WeChat: zzzlhao"
+      }
+    ],
+    "notices": [
+      {
+        "k": "60 days, no key",
+        "p": "This build needs no activation code. Open it and you have a 60-day licence, counted from the day you first launch it. It costs nothing — I only want to see what people do with it. When the 60 days run out, message me on WeChat (zzzlhao) for a renewal code."
+      },
+      {
+        "k": "Neither link works?",
+        "p": "Message me on WeChat (zzzlhao) and I'll send you the installer directly — tell me whether you're on a Mac or Windows."
+      },
+      {
+        "k": "Blocked on first launch?",
+        "p": "macOS may stop it the first time (\"cannot verify the developer\"). Right-click the icon → Open, then Open again. Once is enough. On Windows, if SmartScreen intervenes, choose More info → Run anyway. Still stuck? Send me a screenshot."
+      }
+    ],
+    "steps": [
+      {
+        "n": "STEP 01",
+        "h4": "Download and drag to Applications",
+        "p": "Open the dmg, drag Alkaid into Applications, double-click to launch. On Windows, unzip and double-click Alkaid.exe."
+      },
+      {
+        "n": "STEP 02",
+        "h4": "It just works",
+        "p": "No code to enter. The 60-day licence starts on first launch; Settings → General → Licence shows how many days are left."
+      },
+      {
+        "n": "STEP 03",
+        "h4": "Drop your files in",
+        "p": "Drag in case files, contracts, recordings. Wait for it to finish sorting, then start asking."
+      }
+    ]
+  },
+  "price": {
+    "kicker": "Cost",
+    "h2": [
+      "One thing right now:",
+      "get it into the hands of people who need it"
+    ],
+    "sub": "The app itself is free during closed and open beta — not a cent. The only thing you need to bring is an API key for a model you can call.",
+    "cards": [
+      {
+        "name": "The app",
+        "amt": "Free",
+        "amtSmall": "during beta",
+        "items": [
+          "Download and use it, 60-day licence, no charge",
+          "Installed on your machine; the library never syncs to a cloud",
+          "Updates are a matter of swapping the package"
+        ]
+      },
+      {
+        "name": "Model API",
+        "amt": "Bring your own",
+        "amtSmall": "billed by the provider",
+        "items": [
+          "Use your own model account, pay the provider's rates",
+          "Stick to official channels — avoid relays of unknown origin",
+          "A local AI hardware option keeps everything on your own machine"
+        ]
+      }
+    ],
+    "custom": {
+      "k": "Custom work",
+      "p": "If you want Alkaid rolled out to a team or a firm — building the library, cleaning and filing the material, teaching your people how to ask, running regular health checks — or you need a fully local or on-premises deployment, talk to me. WeChat: zzzlhao, mention \"Alkaid custom\"."
+    }
+  },
+  "faq": {
+    "kicker": "FAQ",
+    "h2": "The things you'll ask",
+    "items": [
+      {
+        "q": "Where does my material go?",
+        "a": "The files, the index and the logs stay on your computer; the app syncs nothing to any server. Answering needs a model: connect your own model API, or if you don't want the material to leave the machine at all, there is a local AI hardware option that runs the model on your own hardware."
+      },
+      {
+        "q": "Does it work offline?",
+        "a": "The library opens, browses and searches with the network off. Answering needs a model: with an online API that means a connection; with the local AI hardware option nothing needs the network."
+      },
+      {
+        "q": "Will it invent statutes or cases?",
+        "a": "It isn't allowed to answer anything the library doesn't cover: if it can't find it, it says the library has nothing and records the gap. Every citation goes through a verbatim check by a script, and a quote that doesn't match the source doesn't make it into the answer. Those constraints make fabrication rare.\n\nBut no model is zero-risk. When you use it on real material, check the answer against the source. That is exactly why every claim carries its citation: verifying takes one click."
+      },
+      {
+        "q": "How much material can it hold?",
+        "a": "No limit is set today. We have tested with around 2,000 documents without trouble. Retrieval can occasionally be slow — if you have a very large collection, or something feels off, talk to the developer."
+      },
+      {
+        "q": "Which devices are supported?",
+        "a": "Mac (Apple silicon) and Windows (64-bit) today; Intel Macs are in progress. There is no phone version, and — because this build is designed to run locally without a network — no web version either."
+      },
+      {
+        "q": "What happens to my files if I uninstall?",
+        "a": "Your material is ordinary Markdown in your own folder. Uninstalling the app doesn't touch it; open it in Obsidian or any editor."
+      },
+      {
+        "q": "Where do I report a problem or suggest something?",
+        "a": "Straight to me: WeChat zzzlhao, or email fuyaoai@agent.qq.com.\n\nCan't install, hit an error, got a wrong answer, want a feature — during beta every piece of feedback genuinely shapes the next build."
+      }
+    ]
+  },
+  "footer": {
+    "brand": "Alkaid",
+    "note": "Alkaid is the seventh star of the Big Dipper. The name is meant to say: the direction is already set — what remains is reading the material carefully, one document at a time. Questions or problems: email fuyaoai@agent.qq.com, or add me on WeChat. Either reaches me.",
+    "links": {
+      "download": "Download",
+      "faq": "FAQ",
+      "mail": "Email me"
+    },
+    "wechat": "WeChat zzzlhao",
+    "copy": "© 2026 Alkaid",
+    "tagline": "Your files aren't uploaded. They stay on your own computer.",
+    "disclaimer": "AI output cannot be guaranteed accurate. Anything you intend to rely on must be checked by a person."
+  },
+  "lang": {
+    "other": "zh-CN",
+    "otherPath": "/",
+    "selfPath": "/en/"
+  },
+  "closing": {
+    "h2": "Try it with your messiest file",
+    "sub": "No tidying first. Pick the ten most chaotic documents you have, drop them in, and see what comes out. If it isn't for you, nothing is lost.",
+    "cta": "Download the app",
+    "ctaAlt": "Email me"
+  },
+  "details": {
+    "kicker": "Details",
+    "h2": "The things you notice once you use it",
+    "sub": "",
+    "items": [
+      {
+        "h4": "Fast or thorough, your call",
+        "p": "Checking a clause, let it answer straight away. Drafting an opinion, let it think it through. Same model, you choose the depth."
+      },
+      {
+        "h4": "Long conversations keep going",
+        "p": "A case can run for hundreds of turns without hitting a wall: earlier parts are condensed into a summary and the thread continues — no need to start over."
+      },
+      {
+        "h4": "Model capabilities, detected",
+        "p": "Whether the model reasons, reads images, or how much context it has — the app asks the provider directly, so you don't fill in parameters."
+      }
+    ]
+  }
+}

@@ -1,0 +1,476 @@
+{
+  "meta": {
+    "title": "Alkaid — Every answer links back to the exact line it came from",
+    "description": "Alkaid is an AI knowledge base that runs on your own computer. Drop in case files, contracts, policies and meeting notes; ask a question and every claim carries the file and line number behind it. No upload, no account, no sign-in."
+  },
+  "nav": {
+    "why": "Why it's different",
+    "how": "How it works",
+    "library": "Your library",
+    "formats": "Formats",
+    "recognize": "Recognition",
+    "download": "Download",
+    "faq": "FAQ",
+    "cta": "Download",
+    "langSwitch": "中文",
+    "langSwitchTitle": "切换到中文版"
+  },
+  "hero": {
+    "eyebrow": "A local AI knowledge base for legal work",
+    "h1": [
+      "Every answer links back",
+      "to the exact line it came from"
+    ],
+    "lead": "Drop in case files, contracts, policies and meeting notes. Ask in plain language — every claim carries the file and line number behind it. One click takes you there. Your library is a folder on your own computer.",
+    "ctaPrimary": "Download the app",
+    "ctaSecondary": "See how it works",
+    "meta": [
+      "v1.0.0 preview",
+      "60 days, no key required",
+      "No activation code",
+      "No sign-up, no sign-in"
+    ],
+    "shotAlt": "The Alkaid answer view: asked why a Supreme People's Court judgment did not treat a share transfer as a guarantee, the answer gives three reasons, each cited to a section and line number in the judgment",
+    "shotCap": "Real interface. \"§3, point 1\" and \"lines 147–157\" point at real lines in your library — click one and you are there; footnotes expand to show the passage. The app is Chinese-only today; this page is the English overview."
+  },
+  "trust": [
+    {
+      "k": "No account",
+      "v": "Install and start — no sign-up, no sign-in"
+    },
+    {
+      "k": "No telemetry",
+      "v": "No analytics, no usage data"
+    },
+    {
+      "k": "Library on disk",
+      "v": "Plain Markdown in your folder — uninstalling leaves it"
+    },
+    {
+      "k": "Readable offline",
+      "v": "Open, browse, search with the network off"
+    }
+  ],
+  "why": {
+    "kicker": "Why it's different",
+    "h2": [
+      "It isn't better at sounding confident.",
+      "It's better at being checked."
+    ],
+    "sub": "Any AI will hand you a paragraph that reads well. We add one thing: the ability to check that paragraph on the spot.",
+    "points": [
+      {
+        "idx": "01",
+        "h3": "Cited down to the line",
+        "p": "The answer says §3, point 1 — or lines 147–157. That is a specific line in a specific file. Click it and read the passage yourself."
+      },
+      {
+        "idx": "02",
+        "h3": "If it isn't in the library, it says so",
+        "p": "It only answers from material you have. When it can't find something, it says so and records the gap instead of filling it with plausible prose."
+      },
+      {
+        "idx": "03",
+        "h3": "Your files stay on your computer",
+        "p": "No cloud account, no sync. The library is a folder of Markdown — open it in Obsidian or any editor."
+      },
+      {
+        "idx": "04",
+        "h3": "Correct it once and it remembers",
+        "p": "\"No — here's how we actually do it.\" That sentence is written into the library, and next time it answers your way."
+      }
+    ]
+  },
+  "proof": {
+    "title": "Three rules that don't rely on the model behaving",
+    "items": [
+      {
+        "k": "01 · Audit trail",
+        "h3": "Every question is written to disk",
+        "p": "Question, answer and a snapshot of each citation go to logs/qa.jsonl. Who asked what, when, on which lines — all of it comes back."
+      },
+      {
+        "k": "02 · Verbatim check",
+        "h3": "Citations are verified by a script",
+        "p": "Each quote is compared word for word against the source. If it doesn't match, it isn't allowed in."
+      },
+      {
+        "k": "03 · It declines",
+        "h3": "Gaps get recorded",
+        "p": "Ask about something the library doesn't cover and it won't invent — it tells you what's missing."
+      }
+    ],
+    "note": "The audit trail and the verbatim check are run by a script the assistant calls before answering — not enforced by the kernel. If you are auditing, look at logs/qa.jsonl: a question with no record there is itself a problem."
+  },
+  "how": {
+    "kicker": "How it works",
+    "h2": "Three steps from a pile of files to a library you can question",
+    "sub": "No folders to create, no tags to write, no method to learn. Drop the files in, let it sort them, start asking.",
+    "steps": [
+      {
+        "n": "STEP 01",
+        "h4": "Drop your material in",
+        "p": "Case files, contracts, scans, recordings, spreadsheets — drag them in. Common formats become readable text on the way."
+      },
+      {
+        "n": "STEP 02",
+        "h4": "It files everything itself",
+        "p": "Source documents, case cards, parties, timelines, element tables, statutes, topics — the structure grows layer by layer, and shared references get linked."
+      },
+      {
+        "n": "STEP 03",
+        "h4": "Ask, and get the source",
+        "p": "Ask in your own words. Every sentence carries its source; one click takes you to the line. Correct it once and it remembers."
+      }
+    ],
+    "note": "Answering needs a model: connect your own model API, or use the local AI hardware option so the model runs on your own machine too."
+  },
+  "library": {
+    "kicker": "Your library",
+    "h2": "It files your case the way a case file should be",
+    "sub": "Four Supreme People's Court judgments went in; eight sections and 65 documents came out. You created no folder and wrote no tag.",
+    "shotAlt": "The Alkaid reading view: a judgment opened in its case-file structure, with case status and breadcrumbs at the top, body text readable and editable",
+    "cap": "Reading view: the judgment's text is unchanged and the line numbers line up; case status sits at the top.",
+    "feats": [
+      {
+        "h4": "Common formats, as they are",
+        "p": "PDF, Word, Excel, PowerPoint, scans, recordings — they become readable text on the way in."
+      },
+      {
+        "h4": "Links grow on their own",
+        "p": "When two places reference the same document, it connects them. Across 65 documents, 209 links grew — all visible on the graph."
+      },
+      {
+        "h4": "The library is yours",
+        "p": "A folder of Markdown. Uninstall the app and the material is still there — open it in Obsidian."
+      }
+    ],
+    "stats": [
+      {
+        "n": "8",
+        "label": "sections"
+      },
+      {
+        "n": "65",
+        "label": "documents"
+      },
+      {
+        "n": "209",
+        "label": "links"
+      }
+    ]
+  },
+  "graph": {
+    "kicker": "Graph",
+    "h2": [
+      "On one screen:",
+      "what connects to what"
+    ],
+    "sub": "Each dot is a document, each line a reference, coloured by section. The empty area is the part nobody has written yet.",
+    "shotAlt": "The Alkaid graph view: 68 nodes, 66 parent links and 209 cross-links, coloured by section",
+    "cap": "Real interface: scroll to zoom, drag to pan, click a node and the file tree jumps to that document.",
+    "feats": [
+      {
+        "h4": "One click to the document",
+        "p": "Any node opens the document behind it, and every link inside a document jumps back."
+      },
+      {
+        "h4": "Find the islands",
+        "p": "A cluster with few lines, a node hanging alone — material nobody uses, or something that should have been written."
+      },
+      {
+        "h4": "Not decoration",
+        "p": "Computed from the real links in your library, not drawn to look good. Add a document and a line appears."
+      }
+    ],
+    "stats": [
+      {
+        "n": "68",
+        "label": "nodes"
+      },
+      {
+        "n": "66",
+        "label": "parent links"
+      },
+      {
+        "n": "209",
+        "label": "cross-links"
+      }
+    ]
+  },
+  "uses": {
+    "kicker": "Who uses it",
+    "h2": [
+      "Start with your problem.",
+      "Then what it does about it."
+    ],
+    "sub": "Not an assistant that does everything. Three kinds of people, three specific headaches.",
+    "items": [
+      {
+        "h4": "Lawyers and legal professionals",
+        "painLabel": "Where it hurts",
+        "pain": "Too many cases, material everywhere, and the important part still has to be found by hand.",
+        "fixLabel": "What it does",
+        "fix": "Timeline, parties, amounts and the points in dispute fit on one screen, with inconsistencies flagged. Whatever is missing becomes a list to chase."
+      },
+      {
+        "h4": "Parties to a case",
+        "painLabel": "Where it hurts",
+        "pain": "You don't know the law, so half of it is panic. A stack of evidence and no idea which page matters.",
+        "fixLabel": "What it does",
+        "fix": "People, dates, amounts and the legal relationship at each step, laid out in order. Which statute applies and what comes next, one point at a time."
+      },
+      {
+        "h4": "Companies, institutions, departments",
+        "painLabel": "Where it hurts",
+        "pain": "Contracts live on three laptops and one contract has three versions. When the person who handled it leaves, what was agreed is lost.",
+        "fixLabel": "What it does",
+        "fix": "Contracts, disputes, complaints and penalties go into one library with older versions marked. Reviewing means comparing clause by clause against your own template."
+      }
+    ],
+    "note": "AI output cannot be guaranteed accurate. Anything you intend to rely on must be checked by a person."
+  },
+  "formats": {
+    "kicker": "Formats",
+    "h2": "Whatever the format, drop it in",
+    "sub": "No converting first, no Python. Install the app and drag the file in.",
+    "groups": [
+      {
+        "h4": "Documents",
+        "p": "PDF · Word (doc / docx) · Excel (xlsx / xlsm) · PowerPoint (pptx / pptm) · RTF · ODT · HTML · Markdown · txt · csv · JSON · YAML · log"
+      },
+      {
+        "h4": "Images and scans",
+        "p": "png · jpg · jpeg · webp · bmp · gif · tif · tiff · heic · heif"
+      },
+      {
+        "h4": "Audio and video",
+        "p": "mp3 · wav · m4a · aac · flac · aiff · ogg · opus · wma · mp4 · mov · m4v"
+      }
+    ],
+    "note": "Doubtful scan pages are re-read by a local model — see the next section. On Windows, audio transcription needs the speech model downloaded once inside the app (the engine ships with the installer); image text recognition works on both platforms."
+  },
+  "download": {
+    "kicker": "Download",
+    "h2": "Install it. Drop your files in.",
+    "sub": "Double-click to install and it opens ready to use. This build carries a 60-day licence — no activation code, no sign-up.",
+    "cards": [
+      {
+        "os": "macOS",
+        "tag": "Recommended",
+        "meta": "Apple silicon (M1 / M2 / M3 / M4)<br>v1.0.0 · 147 MB download · .dmg<br>About 341 MB once installed",
+        "btn": "Download for macOS",
+        "alt": "Intel Macs: not built yet"
+      },
+      {
+        "os": "Windows",
+        "tag": "No install",
+        "meta": "64-bit (Windows 10 / 11)<br>v0.20.31 · 156 MB download · .zip<br>Unzip and run Alkaid.exe, about 414 MB",
+        "btn": "Download for Windows",
+        "alt": "Unzip and run Alkaid.exe — nothing to install. The Windows 1.0.0 build is being verified on real hardware."
+      },
+      {
+        "os": "Mirror for China",
+        "tag": "Backup",
+        "meta": "Direct link via Lark · Mac and Windows installers<br>Use this if GitHub won't download",
+        "btn": "Mirror download",
+        "alt": "Still stuck? WeChat: zzzlhao"
+      }
+    ],
+    "notices": [
+      {
+        "k": "60 days, no key",
+        "p": "Open it and you have a 60-day licence, counted from first launch, free of charge. To keep going after that, message me on WeChat (zzzlhao) for a renewal code."
+      },
+      {
+        "k": "Neither link works?",
+        "p": "Message me on WeChat (zzzlhao) and I'll send the installer — tell me Mac or Windows."
+      },
+      {
+        "k": "Blocked on first launch?",
+        "p": "macOS may say \"cannot verify the developer\": right-click the icon → Open, then Open again. Once is enough. On Windows, choose More info → Run anyway."
+      }
+    ],
+    "steps": [
+      {
+        "n": "STEP 01",
+        "h4": "Download and drag to Applications",
+        "p": "Open the dmg, drag Alkaid into Applications, double-click. On Windows, unzip and run Alkaid.exe."
+      },
+      {
+        "n": "STEP 02",
+        "h4": "It just works",
+        "p": "No code to enter. The 60-day licence starts on first launch; Settings → General → Licence shows the days left."
+      },
+      {
+        "n": "STEP 03",
+        "h4": "Drop your files in",
+        "p": "Drag in case files, contracts, recordings. Wait for it to finish sorting, then start asking."
+      }
+    ]
+  },
+  "price": {
+    "kicker": "Cost",
+    "h2": [
+      "One thing right now:",
+      "get it into the hands of people who need it"
+    ],
+    "sub": "The app is free during closed and open beta. The only thing you bring is an API key for a model you can call.",
+    "cards": [
+      {
+        "name": "The app",
+        "amt": "Free",
+        "amtSmall": "during beta",
+        "items": [
+          "Download and use it, 60-day licence, no charge",
+          "Installed on your machine; the library never syncs to a cloud",
+          "Updates are a matter of swapping the package"
+        ]
+      },
+      {
+        "name": "Model API",
+        "amt": "Bring your own",
+        "amtSmall": "billed by the provider",
+        "items": [
+          "Use your own model account, pay the provider's rates",
+          "Stick to official channels: DeepSeek, Zhipu, Volcano Engine, Alibaba Cloud",
+          "A local AI hardware option keeps everything on your machine"
+        ]
+      }
+    ],
+    "custom": {
+      "k": "Custom work",
+      "p": "Rolling it out to a team or a firm — building the library, cleaning and filing the material, teaching your people how to ask, regular health checks — or a fully local deployment. WeChat: zzzlhao, mention \"Alkaid custom\"."
+    }
+  },
+  "faq": {
+    "kicker": "FAQ",
+    "h2": "The things you'll ask",
+    "items": [
+      {
+        "q": "Where does my material go?",
+        "a": "Files, index and logs stay on your computer; the app syncs nothing to any server. Answering needs a model: connect your own API, or use the local AI hardware option."
+      },
+      {
+        "q": "Does it work offline?",
+        "a": "The library opens, browses and searches offline. Answering needs a model: an online API needs a connection; the local hardware option needs none."
+      },
+      {
+        "q": "Will it invent statutes or cases?",
+        "a": "It isn't allowed to answer anything the library doesn't cover: it says so and records the gap. Every citation passes a verbatim check by a script, and a quote that doesn't match doesn't make it in.\n\nBut no model is zero-risk. Check answers against the source — every claim carries its citation, so verifying takes one click."
+      },
+      {
+        "q": "How much material can it hold?",
+        "a": "No limit today; tested with around 2,000 documents without trouble."
+      },
+      {
+        "q": "Which devices are supported?",
+        "a": "Mac (Apple silicon) and Windows (64-bit); Intel Macs are in progress. No phone version and no web version — this build runs locally."
+      },
+      {
+        "q": "What happens to my files if I uninstall?",
+        "a": "Your material is ordinary Markdown in your own folder. Uninstalling doesn't touch it; open it in any editor."
+      },
+      {
+        "q": "Where do I report a problem?",
+        "a": "WeChat zzzlhao, or email fuyaoai@agent.qq.com.\n\nCan't install, hit an error, got a wrong answer, want a feature — during beta every piece of feedback shapes the next build."
+      }
+    ]
+  },
+  "footer": {
+    "brand": "Alkaid",
+    "note": "Alkaid is the seventh star of the Big Dipper. Questions or problems: email fuyaoai@agent.qq.com, or add me on WeChat.",
+    "links": {
+      "download": "Download",
+      "faq": "FAQ",
+      "mail": "Email me"
+    },
+    "wechat": "WeChat zzzlhao",
+    "copy": "© 2026 Alkaid",
+    "disclaimer": "AI output cannot be guaranteed accurate. Anything you intend to rely on must be checked by a person.",
+    "credits": {
+      "k": "Built on",
+      "p": "The recognition step stands on two open-source teams: MiniCPM-OCR from OpenBMB reads, SenseVoice from Alibaba's FunAudioLLM listens. Thank you for open-sourcing both.",
+      "links": [
+        {
+          "label": "How it works · alkaid-ocr-demo",
+          "href": "https://github.com/fuyaoai/alkaid-ocr-demo"
+        },
+        {
+          "label": "MiniCPM-OCR · OpenBMB",
+          "href": "https://github.com/OpenBMB/MiniCPM-OCR"
+        },
+        {
+          "label": "SenseVoice · FunAudioLLM",
+          "href": "https://github.com/QwenAudio/SenseVoice"
+        },
+        {
+          "label": "sherpa-onnx",
+          "href": "https://github.com/k2-fsa/sherpa-onnx"
+        },
+        {
+          "label": "llama.cpp",
+          "href": "https://github.com/ggml-org/llama.cpp"
+        }
+      ]
+    }
+  },
+  "lang": {
+    "other": "zh-CN",
+    "otherPath": "../",
+    "selfPath": "./"
+  },
+  "closing": {
+    "h2": "Try it with your messiest file",
+    "sub": "No tidying first. Pick the ten most chaotic documents you have, drop them in, and see what comes out. If it isn't for you, nothing is lost.",
+    "cta": "Download the app",
+    "ctaAlt": "Email me"
+  },
+  "details": {
+    "kicker": "Details",
+    "h2": "The things you notice once you use it",
+    "sub": "",
+    "items": [
+      {
+        "h4": "Fast or thorough, your call",
+        "p": "Checking a clause, let it answer straight away. Drafting an opinion, let it think it through. Same model, you choose the depth."
+      },
+      {
+        "h4": "Long conversations keep going",
+        "p": "A case can run for hundreds of turns: earlier parts are condensed into a summary and the thread continues."
+      },
+      {
+        "h4": "Model capabilities, detected",
+        "p": "Whether the model reasons, reads images, how much context it has — the app asks the provider directly."
+      }
+    ]
+  },
+  "recognize": {
+    "kicker": "Recognition",
+    "h2": [
+      "When it can't read a page,",
+      "it knows"
+    ],
+    "sub": "The system recogniser runs first, and that is usually enough. Only the pages it isn't sure about go to a local model — no network, no upload, and the earlier text is kept.",
+    "cards": [
+      {
+        "h4": "Scans · the system recogniser goes first",
+        "p": "The built-in recogniser is fastest. Hundreds of pages take it first, and anything it can't read gets marked rather than guessed."
+      },
+      {
+        "h4": "Recognition boost · MiniCPM-OCR",
+        "p": "Pages shot on a phone, stamped or skewed go to MiniCPM-OCR 1.0, open-sourced by OpenBMB: 1.3B parameters on the llama.cpp server that ships with the app. The 1.7GB of weights download once, then everything is offline. Three pages at most per run, roughly 40–70 seconds a page.",
+        "meta": "Measured: a 13-page scan, three pages re-read in 82 seconds — all 31 rows correct, total line ¥133,028 right. Then it gets checked: the rows are summed against the total line, and the model reads the total off the original image on its own. Both have to agree.",
+        "link": {
+          "label": "See how this works",
+          "href": "https://github.com/fuyaoai/alkaid-ocr-demo"
+        }
+      },
+      {
+        "h4": "Speech · SenseVoice",
+        "p": "SenseVoice, open-sourced by Alibaba's FunAudioLLM: 226MB, five languages (Mandarin, Cantonese, English, Japanese, Korean), transcribed on your machine. A meeting recording becomes minutes you can search."
+      }
+    ],
+    "note": "The recognition boost is macOS-only for now; Windows uses the system OCR. Models download on first use — after that it works offline."
+  }
+}

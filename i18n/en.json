@@ -365,7 +365,7 @@
       },
       {
         "q": "Which devices are supported?",
-        "a": "Mac (Apple silicon) and Windows (64-bit); Intel Macs are in progress. No phone version and no web version — this build runs locally."
+        "a": "Mac (Apple silicon) and Windows (64-bit); Intel Macs are in progress. No phone version and no web version. Your files and index stay on your machine: cloud models need a connection, local-model setups run fully offline."
       },
       {
         "q": "What happens to my files if I uninstall?",
